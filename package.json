@@ -1,0 +1,14 @@
+{
+  "name": "market-intelligence-cron",
+  "version": "1.0.0",
+  "description": "6am market intelligence report generator",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "nodemailer": "^6.9.7"
+  }
+}
